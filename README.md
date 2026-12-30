@@ -26,7 +26,7 @@ maven("https://raw.githubusercontent.com/homa-games/amneziawg-android/repository
 
 Declare dependency
 ```
-implementation("org.amnezia.awg:awg-tunnel:3.1.20261017")
+implementation("org.amnezia.awg:awg-tunnel:3.1.20261230")
 ```
 
 Build tunnel library
